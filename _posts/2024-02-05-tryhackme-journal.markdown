@@ -2,7 +2,7 @@
 layout: default
 modal-id: 6
 title: TryHackMe Journal
-img: img/portfolio/Linux terminal and field notebook-4.png
+img: Linux terminal and field notebook-4.png
 alt: image-alt
 
 # Add the link to your journal below
