@@ -7,23 +7,31 @@
         <hr class="star-primary">
       </div>
     </div>
+
     <div class="portfolio-flex-row">
       {% for post in site.posts %}
       <div class="portfolio-flex-item portfolio-item">
         <a href="#portfolioModal-{{ post.modal-id }}" class="portfolio-link" data-toggle="modal">
-          <div class="caption">
-            <div class="caption-content">
-              <i class="fa fa-search-plus fa-3x"></i>
+          <div class="project-card-image">
+            <div class="caption" aria-hidden="true">
+              <div class="caption-content">
+                <i class="fa fa-search-plus fa-3x"></i>
+              </div>
             </div>
+            <img src="img/portfolio/{{ post.img }}" class="portfolio-image" alt="{{ post.alt }}">
           </div>
-          <img src="img/portfolio/{{ post.img }}" class="portfolio-image" alt="{{ post.alt }}">
+
+          <div class="project-card-body">
+            <h3>{{ post.title }}</h3>
+            <span class="project-status">Coming Soon</span>
+          </div>
         </a>
-        <h3 class="text-center">{{ post.title }}</h3>
       </div>
       {% endfor %}
     </div>
   </div>
 </section>
+
 <style>
   #portfolio .portfolio-flex-row {
     display: grid;
@@ -38,10 +46,50 @@
     margin: 0;
   }
 
+  #portfolio .portfolio-link {
+    display: block;
+    max-width: none;
+    margin: 0;
+    border: 1px solid #dbe3ef;
+    border-radius: 12px;
+    overflow: hidden;
+    color: #0f172a;
+    text-decoration: none;
+  }
+
+  #portfolio .portfolio-link:hover,
+  #portfolio .portfolio-link:focus-visible {
+    border-color: #2563eb;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.16);
+  }
+
+  #portfolio .project-card-image {
+    position: relative;
+  }
+
+  #portfolio .project-card-body {
+    padding: 16px 18px;
+    background: #fff;
+    text-align: center;
+  }
+
+  #portfolio .project-card-body h3 {
+    margin: 0 0 8px;
+  }
+
+  #portfolio .project-status {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: #dbeafe;
+    color: #1e3a8a;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
   @media (max-width: 767px) {
     #portfolio .portfolio-flex-row {
       grid-template-columns: 1fr;
     }
   }
 </style>
-
