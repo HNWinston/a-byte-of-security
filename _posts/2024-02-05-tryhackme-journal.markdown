@@ -9,5 +9,5 @@ alt: image-alt
 project-url: 
 
 # Once you've completed your project, update the 'description' below to this one: Completed 17 TryHackMe rooms, gaining hands-on skills in Linux and Windows fundamentals, log analysis, network troubleshooting with Wireshark, and incident handling with Splunk.
-description: Coming Soon!
+description: Document hands-on cybersecurity labs, what I tested, and what I learned.
 ---
