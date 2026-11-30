@@ -1,7 +1,7 @@
 ---
 layout: default
 modal-id: 2
-title: Incident Handlers Journal
+title: Incident Handler's Journal
 img: incident.png
 alt: image-alt
 
