@@ -2,7 +2,7 @@
 layout: default
 modal-id: 5
 title: Incident Handler's Journal
-img: img/portfolio/Amber Alert on Analyst Workstation-2.png
+img: Amber Alert on Analyst Workstation-2.png
 alt: image-alt
 
 # Add the link to your journal below
