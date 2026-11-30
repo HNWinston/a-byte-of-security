@@ -24,6 +24,9 @@
           <div class="project-card-body">
             <h3>{{ post.title }}</h3>
             <span class="project-status">Coming Soon</span>
+            {% if post.preview %}
+              <p class="project-preview">{{ post.preview | escape }}</p>
+            {% endif %}
           </div>
         </a>
       </div>
@@ -85,6 +88,13 @@
     color: #1e3a8a;
     font-size: 13px;
     font-weight: 600;
+  }
+
+  #portfolio .project-preview {
+    margin: 10px 0 0;
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.5;
   }
 
   @media (max-width: 767px) {
